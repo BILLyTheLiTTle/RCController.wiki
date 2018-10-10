@@ -13,7 +13,7 @@ Download it from Google Play, or download this repository and compile it and you
 Controlling the engine is nothing more than a handshake and a goodbye between the client and the server. They exchange some information for their communication. For more information continue reading [[here|Engine Control]].
 
 ## Steering Control
-The steering wheel control is nothing more than changing the steering angle using a `SeekBar`. It has some different functionality that usual but the main idea is the same. For more information continue reading [[here|Steering Control]].
+The steering wheel control is nothing more than changing the steering angle using a `SeekBar`. It has some different functionality than usual but the main idea is the same. For more information continue reading [[here|Steering Control]].
 
 ## Transmission Control
 The transmission control has to do about throttle, brake, reverse and cruise control. Any car should have the following features and you guessed right. This car has all these features too! Actually what kind of car is a vehicle which cannot throttle or stop itself?! Keep reading [[here|Transmission Control]] in order to find out how these extreme (and unique!!!) features work from the perspective of the driver!
