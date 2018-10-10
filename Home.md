@@ -10,10 +10,10 @@ The requirements of the device are:
 Download it from Google Play, or download this repository and compile it and you are ready to go!
 
 ## Engine Control
--#-
+Controlling the engine is nothing more than a handshake and a goodbye between the client and the server. They exchange some information for their communication. For more information continue reading [[here|Engine Control]].
 
 ## Steering Control
--#-
+The steering wheel control is nothing more than changing the steering angle using a `SeekBar`. It has some different functionality that usual but the main idea is the same. For more information continue reading [[here|Steering Control]].
 
 ## Transmission Control
 -#-
