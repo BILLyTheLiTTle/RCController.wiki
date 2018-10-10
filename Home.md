@@ -1,15 +1,13 @@
 ## Short Description
-This is the default controller for the [[RCCar|https://github.com/BILLyTheLiTTle/RCCar]]. Of course you are free to create your own controller (iOS, webpage, etc) but this controller is the default! If for any case you created a different kind of controller let me know about the repository and I am going to mention it as an alternative controller. 
+This is the default controller for the [[RCCar|https://github.com/BILLyTheLiTTle/RCCar]]. Of course you are free to create your own controller (iOS, webpage, etc) but this controller is the default! If for any case you created a different kind of controller let me know about it and I am going to mention it (I prefer open source applications) as an alternative controller. 
 
 ## Requirements
-The hardware requirements will be mentioned in each section. The software requirements are:
-- [[Raspbian|https://www.raspberrypi.org/downloads/raspbian/]]
-- Oracle JDK 8 or newer
-- Most recent version of [[Kotlin compiler|https://kotlinlang.org/docs/tutorials/command-line.html]]
-- Any other software needed is already included (pi4j library) or will be downloaded automatically (gradle) during the first run.
+The requirements of the device are:
+- Display size > 5.5-inch. You can try it with a smaller display but I am not sure if you will enjoy it.
+- Android version 4.3.1 and above
 
 ## Run
--##-
+Download it from Google Play, or download this repository and compile it and you are ready to go!
 
 ## Engine
 The server listens for requests to change the engine state. Starting the engine works like a handshake between the client and the server. Stopping the engine works as a goodbye between the client and the server.
