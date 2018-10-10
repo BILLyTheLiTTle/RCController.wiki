@@ -22,7 +22,7 @@ The transmission control has to do about throttle, brake, reverse and cruise con
 An object that moves around with high speeds is a danger for everyone and for everything. Even for itself. Sometimes the car itself takes decisions but most of the time the driver must do the driving. That's why the user must be informed about safety concerns. Keep reading [[here|Safety]] to find out what kind of safety concerns the user could take responsibility for.
 
 ## Electrics Control
-Last but not least are the electrics. The car supports electrics so the controller should support them too. It is also a good to practice how the turn lights work. A lot of people don't remember their usage, so I am going to remind them their main usage. Keep reading [[here| Electrics Control]] to find out more.
+Last but not least are the electrics. The car supports electrics so the controller should support main electrics controls such as turn lights and emergency lights. Keep reading [[here| Electrics Control]] to find out more.
 
 
 ## FAQ
