@@ -1,0 +1,2 @@
+The steering system should be something that could be easily and fast adjusted. I should not be a button because I did not like the way it works. You cannot be precise bu using to buttons.
+`SeekBar` on the other hand is a UI item which could take almost any value as fast as the user wants. The `SeekBar` at the moment has almost 10 points of steering reference. Whenever the user passes those points (either by dragging or by touching after them) the controller sends a request to the car that the steering wheel should change direction.
