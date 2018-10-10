@@ -1,1 +1,4 @@
-s
+- **The hill start problem**: hill start
+- **The amateur problem**: speed limiter
+- **The hot feedback problem**: temp feedback
+- **The race car problem**: activate sensors
