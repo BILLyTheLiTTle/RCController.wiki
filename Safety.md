@@ -1,6 +1,9 @@
+When we are talking about safety we mean safety for people and for the equipment. Safety, mostly, falls into the user of the rc car. Apart from user's responsibility, the software must be helpful enough to keep things safe, but it should not interfere in bad ways and ruin the joy of playing. Most of the severe problems have been solved in the [[rc car|https://github.com/BILLyTheLiTTle/RCCar/wiki/Safety]]. There are also some different kind of problems to be solved which affect the control of the car and the user feedback.
+## Problems
 - **The hill start problem**: hill start
+- **The phone call problem**: parking brake enable
 - **The amateur problem**: speed limiter
 - **The hot feedback problem**: temp feedback
 - **The race car problem**: activate sensors
-- **The detailed feedback problem**: print to console
-- **The unfaithful problem**: works at any computer, no need for raspberry
+
+## Solutions
