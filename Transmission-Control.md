@@ -15,7 +15,10 @@ The brake is not applied using disc brakes as any regular car. Are applied throu
 The reverse direction is really difficult for a lot of people. One reason is that the steering wheels are the "back" wheels while you are moving in reverse. To avoid accidentally reverse direction, the reverse can be activated by long-clicking an `ImageView`. The you can move in reverse by controlling the throttle as usual.
 
 ## Cruise control
+Let's say that you want to go for a trip (yes, with your rc car!) and you want to be more relaxed. You keep the throttle steady with one finger. With another finger you long-click the cruise control `ImageView`. Now you can lift off the finger from the throttle. When you want to deactivate the cruise control you can simply control the throttle by yourself and it will be deactivated.
 
 ## Parking brake
+Parking brake should be applied when the car is totally stopped. By long-click the `ImageView` you block all 4 wheels of the car.
 
 ## Handbrake
+With just a click (not long-click) you can block the rear wheels only. The wheels keep blocking until you lift the finger from the handbrake `ImageView`. This was implemented with a simple click because it is faster. Who wants to wait for a handbrake to be activated while you want turn a hairpin?!
