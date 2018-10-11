@@ -2,3 +2,5 @@
 - **The amateur problem**: speed limiter
 - **The hot feedback problem**: temp feedback
 - **The race car problem**: activate sensors
+- **The detailed feedback problem**: print to console
+- **The unfaithful problem**: works at any computer, no need for raspberry
