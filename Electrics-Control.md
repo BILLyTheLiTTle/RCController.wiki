@@ -9,4 +9,4 @@ Any car should should have electrics on it, or else it is forbidden to be driven
 - Long-range lights: In conditions there is no light at all the user has to enable the long-range lights for better visibility. But the opposite driver should never be bothered by the long-range lights.
 - Turn lights: The user must remember to use them when changing direction or lane.
 
-As a driver you only need to control the the lights belonging to the "manual" section. In the future I will try to move as much lights as possible to the automatic section.
+As a driver you only need to control the the lights belonging to the [[manual|https://github.com/BILLyTheLiTTle/RCController/wiki/Transmission-Control#brake]] section. In the future I will try to move as much lights as possible to the automatic section.
