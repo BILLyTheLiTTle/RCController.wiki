@@ -8,6 +8,6 @@ When we are talking about safety we mean safety for people and for the equipment
 
 ## Solutions
 - **The hill start problem**: The `SeekBar` which represents the throttle does not start throttling from zero (0) value. There is a threshold which changes the usage of the `SeekBar`. 
---  fdfd
+ -  fdfd
 The user can hold the car in "_braking still_" situation by sliding and holding the `SeekBar` at bottom, the zero (0) value. When 
 <!-- brake on touch of the seekbar -->
