@@ -10,4 +10,5 @@ When we are talking about safety we mean safety for people and for the equipment
 - **The hill start problem**: The `SeekBar` which represents the throttle does not start throttling from zero (0) value. There is a threshold which changes the usage of the `SeekBar`. This threshold is the value of ten (10) at the `SeekBar`
   - _Use case 1: The user holds the car in "braking still" mode_: The user can hold the car in "_braking still_" mode by sliding and holding the `SeekBar` at bottom, the zero (0) value. When The user starts sliding the throttle `SeekBar` upwards the car will be in "_neutral_" mode (when the `SeekBar` will be at value of 10 (ten)). Afterwards a throttle value will be applied depending the progress of the `SeekBar`.
   - _Use case 2: The car is in "parking brake" mode_: The car can be still by applying the "_parking brake_". When the user first touches the throttle `SeekBar`the controller tells the car to be at "_braking still_" mode. Afterwards a throttle value will be applied depending the progress of the `SeekBar`.
+
 Do you have a better [[suggestion|https://github.com/BILLyTheLiTTle/RCController/pulls]]?
