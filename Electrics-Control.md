@@ -10,3 +10,5 @@ Any car should should have electrics on it, or else it is forbidden to be driven
 - Turn lights: The user must remember to use them when changing direction or lane.
 
 As a driver you only need to control the the lights belonging to the [[manual|https://github.com/BILLyTheLiTTle/RCController/wiki/Transmission-Control#brake]] section. In the future I will try to move as much lights as possible to the automatic section.
+
+## User Guide
