@@ -22,3 +22,5 @@ Parking brake should be applied when the car is totally stopped. By long-click t
 
 ## Handbrake
 With just a click (not long-click) you can block the rear wheels only. The wheels keep blocking until you lift the finger from the handbrake `ImageView`. This was implemented with a simple click because it is faster. Who wants to wait for a handbrake to be activated while you want turn a hairpin?!
+
+## User Guide
