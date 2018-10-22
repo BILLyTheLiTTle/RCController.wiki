@@ -17,4 +17,7 @@ In case you have a better [[solution|https://github.com/BILLyTheLiTTle/RCControl
   - use a server in the handheld device in order to receive info in real time
   - vibrate the device for a standard period in order to notify the user that something is wrong
   - use different images and colors to depict the problem. The images and colors should be something familiar with his everyday life (for example red means low status, danger etc, green means that everything is alright, so on and so forth).
-- **The race car problem**: Any race car should not have any electronic assistance. But this should be true only in a track. This car also can and should be used in public areas too. Every safety assistance should be implemented in respect to the quote "_The car should interfere as less as possible and should let the driver do the driving_". I don't if this is absolutely possible but this project is going to give a try? <!-- present the driving setup with electronics activated or semi-activated -->
+- **The race car problem**: The solution here is really simple. Give the options to user to do what he wants. The car has three handling assistance settings:
+  - No assistance: 
+  - Warning assistance
+  - Full assistance
