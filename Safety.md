@@ -21,4 +21,5 @@ In case you have a better [[solution|https://github.com/BILLyTheLiTTle/RCControl
   - No assistance: Neither there will be any assistance to help the driver nor to inform his about errors for the handling (traction control system, collision detection, etc)
   - Warning assistance: There will be no assistance to help the driver but the controller will inform the user about errors for the handling (traction control system, collision detection, etc). I don't know if this will be helpful because the user must see the screen most of the time but it will be implemented in the controller anyway.
   - Full assistance: There will be assistance to help the driver and the controller will inform the user about errors for the handling (traction control system, collision detection, etc). I don't know if this will be helpful because the user must see the screen most of the time but it will be implemented in the controller anyway.
+
 In "_warning assistance_" and "_full assistance_" mode the device will be vibrated for a tiny period of time (less than "_The feedback problem_" in order to notify the user without disturbing the driving.
